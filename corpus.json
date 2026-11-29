@@ -1320,6 +1320,159 @@
     "rust"
    ],
    "role": "negative-control"
+  },
+  {
+   "name": "zx",
+   "remote": "https://github.com/google/zx.git",
+   "rev": "3b04a6ae3e34b1a7ee6b925f1efcceb901f0d8a5",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "wireit",
+   "remote": "https://github.com/google/wireit.git",
+   "rev": "246ff097903a98ada017686a3773f36cc9257f13",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "lit",
+   "remote": "https://github.com/lit/lit.git",
+   "rev": "b17fb14470c69a68205c10b69451883da07f4dde",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "clasp",
+   "remote": "https://github.com/google/clasp.git",
+   "rev": "e9441e57b0ae398fdb8524dada9372c1ed8590e0",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "release-please",
+   "remote": "https://github.com/googleapis/release-please.git",
+   "rev": "6118ca3dab83e5b27643da3fbe7bc9ad6fadf7dd",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "firebase-tools",
+   "remote": "https://github.com/firebase/firebase-tools.git",
+   "rev": "03cd14eb7d29195d144ac9e444a32e8423c7d4c1",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "kysely",
+   "remote": "https://github.com/kysely-org/kysely.git",
+   "rev": "b0fb79ec49129ba34532ce76feef4db577240a4d",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "drizzle-orm",
+   "remote": "https://github.com/drizzle-team/drizzle-orm.git",
+   "rev": "3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "valibot",
+   "remote": "https://github.com/open-circle/valibot.git",
+   "rev": "d9ecb5914625e2c359c3e29166035c76643cbfb1",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "react-router",
+   "remote": "https://github.com/remix-run/react-router.git",
+   "rev": "28d4033123362887f095be4a98b3276f20c53f2b",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "vitest",
+   "remote": "https://github.com/vitest-dev/vitest.git",
+   "rev": "c08e4db58db1bfbcdb2f9a46a33ba02b3ea158ad",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "effect",
+   "remote": "https://github.com/Effect-TS/effect.git",
+   "rev": "ddc5b589c6cb1e77b9e0ea6deaf8b9279b2d7050",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "got",
+   "remote": "https://github.com/sindresorhus/got.git",
+   "rev": "c196ad006b5c5c21717bafb93a384e68d2f33998",
+   "languages": [
+    "typescript"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "abseil-py",
+   "remote": "https://github.com/abseil/abseil-py.git",
+   "rev": "fcf374235a170c021b84c682b76f6c4d21d7a671",
+   "languages": [
+    "python"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "optax",
+   "remote": "https://github.com/google-deepmind/optax.git",
+   "rev": "5defa17898853848ee8e850c84be81a79824fe44",
+   "languages": [
+    "python"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "tarpc",
+   "remote": "https://github.com/google/tarpc.git",
+   "rev": "5d54c216096fb88b0a26d0c431c0483611601110",
+   "languages": [
+    "rust"
+   ],
+   "role": "negative-control"
+  },
+  {
+   "name": "argh",
+   "remote": "https://github.com/google/argh.git",
+   "rev": "939affd3acc60395bb34749cabb80cc19bcd20eb",
+   "languages": [
+    "rust"
+   ],
+   "role": "negative-control"
   }
  ]
 }
