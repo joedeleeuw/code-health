@@ -29,7 +29,7 @@ repos:
     rev: v0.2.0
     hooks:
       - id: pattern-rules
-        exclude: ^docs/field-notes/
+        exclude: ^generated/
 ```
 
 - `code_health/sgconfig-off.yml` runs the rules under `rules-off/`, which are off by default: correct matches that a graded sample found mostly not worth changing.

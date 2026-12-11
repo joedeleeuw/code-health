@@ -1,7 +1,7 @@
 id: dated-comment-rust
 language: Rust
 severity: error
-message: Dated provenance prose in a comment. History belongs in field notes and commit bodies, not in code.
+message: Dated provenance prose in a comment. History belongs in commit bodies, not in code or field notes.
 ignores:
   - "**/gen/**"
   - "**/generated/**"
